@@ -1,0 +1,40 @@
+body {
+    padding-top: 56px;
+}
+
+.custom-navbar .nav-link {
+    color: white !important; 
+}
+
+.custom-navbar .nav-link:hover {
+    color: #EEDF7A !important; 
+}
+
+.nav-link.active {
+    color: #EEDF7A !important; 
+}
+
+.custom-footer {
+    background-color: #3A7D44; 
+}
+
+.btn-outline-custom {
+    color: #3A7D44;
+    border-color: #3A7D44;
+}
+
+.btn-outline-custom:hover {
+    background-color: #3A7D44;
+    color: white;
+}
+
+.btn-custom {
+    background-color: #3A7D44;  
+    color: white;               
+    border: none;
+}
+
+.btn-custom:hover {
+    background-color: #EEDF7A;
+    color: #3A7D44;
+}
